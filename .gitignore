@@ -1,0 +1,13 @@
+venv/
+**pycache**/
+.ipynb_checkpoints/
+
+*.pyc
+*.pyo
+
+mlruns/
+
+reports/*.html
+
+.DS_Store
+.env
